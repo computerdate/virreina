@@ -266,7 +266,7 @@ text-shadow: 0 0 10px #000;
 
 #pregunta6 {
   position: absolute;
-  left: 70%;
+  left: 62%;
   top: 12%;
   right: auto;
 }
@@ -280,8 +280,8 @@ text-shadow: 0 0 10px #000;
 
 #pregunta8 {
   position: absolute;
-  left: 20%;
-  top: 50%;
+  left: 6%;
+  top: 30%;
   right: auto;
 }
 
@@ -311,7 +311,9 @@ text-shadow: 0 0 10px #000;
       content: attr(data-hover);
       visibility: hidden;
       opacity: 0;
-      width: auto;
+      width: max-content;
+      max-width: 34vw;
+      white-space: pre-line;
       background-color: white;
       color: #000;
       text-align: right;
