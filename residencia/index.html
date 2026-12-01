@@ -1,17 +1,26 @@
 
 <!DOCTYPE html>
+<html lang="es">
 <head>
-<title> 🟄 virreina 🟄 </title>
-<meta name="description" content="Virreina Artist Residency – Colombia
-Virreina.space  › residencias
-Virreina Residency 	
-the OPEN CALL is addressed to cultural artists agents of all disciplines and locations. The program consists of four weeks in which residents will have a series of trips, hikes, and other outdoor activities that will link them to the territory and their research process. Participants will have access to private accommodations, common areas, and assistance from our team to support their practice. additionally, at the end of the residency period, we will propose a group exhibition in collaboration with a curatorial agent of the local circuit.">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
-<meta name="og:title" property="og:title" content="virreina" />
-<meta name="og:description" property="og:description" content="artes de la campo al compu" />
-<meta property="og:image" content="https://d2w9rnfcy7mm78.cloudfront.net/20258157/original_cb2d2cb2a0fa98eeceb439265532836d.png?1675757381?bc=0" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residencias artísticas: Piso Térmico y Loma Serena | Virreina</title>
+<meta name="description" content="Dos residencias artísticas en Colombia: Piso Térmico (Bogotá) y Loma Serena (Boyacá). De 4 a 6 semanas para artistas, escritores, curadores y diseñadores.">
+<link rel="canonical" href="https://virreina.space/residencia/">
+<link rel="alternate" hreflang="es" href="https://virreina.space/residencia/">
+<link rel="alternate" hreflang="en" href="https://virreina.space/residencia/eng.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Virreina">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://virreina.space/residencia/">
+<meta property="og:title" content="Residencias artísticas: Piso Térmico y Loma Serena | Virreina">
+<meta property="og:description" content="Dos residencias artísticas en Colombia: Piso Térmico (Bogotá) y Loma Serena (Boyacá). De 4 a 6 semanas para artistas, escritores, curadores y diseñadores.">
+<meta property="og:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
+<meta property="og:image:alt" content="Logo de Virreina">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Residencias artísticas: Piso Térmico y Loma Serena | Virreina">
+<meta name="twitter:description" content="Dos residencias artísticas en Colombia: Piso Térmico (Bogotá) y Loma Serena (Boyacá). De 4 a 6 semanas para artistas, escritores, curadores y diseñadores.">
+<meta name="twitter:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
 <link rel="shortcut icon" href="https://d2w9rnfcy7mm78.cloudfront.net/20258157/original_cb2d2cb2a0fa98eeceb439265532836d.png?1675757381?bc=0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +29,18 @@ the OPEN CALL is addressed to cultural artists agents of all disciplines and loc
 <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
   <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
   </script>
+<style>
+/* Responsive movil residencia - The CreActives (bloque propio, gana por orden) */
+@media screen and (max-width:600px){
+  html, body{ overflow-x:hidden !important; max-width:100% !important; }
+  .video1, .video2{ width:100vw !important; left:50% !important; }
+  .clock{ max-width:42% !important; left:auto !important; right:2% !important; width:auto !important; overflow:hidden; }
+  .seccion{ max-width:46% !important; left:auto !important; right:2% !important; width:auto !important; }
+  .container{ position:relative !important; z-index:5; width:88% !important; margin:3vh auto 6vh !important;
+    font-size:14px !important; line-height:1.5 !important; text-align:left; color:#111; }
+  .container *{ font-size:14px !important; line-height:1.5 !important; }
+}
+</style>
 </head>
 
 
@@ -75,6 +96,7 @@ the OPEN CALL is addressed to cultural artists agents of all disciplines and loc
 
 
   <body>
+<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px">Residencias artísticas de Virreina en Colombia: Loma Serena (Boyacá) y Piso Térmico (Bogotá)</h1>
 
 
 <!--  seccion  -->
@@ -112,20 +134,20 @@ the OPEN CALL is addressed to cultural artists agents of all disciplines and loc
   
   <div class="video1">
     
-    <video src="../residencia/assetsLomaSerena/LomaSerena2026.mp4" id="video1" preload="auto" autoplay="true" loop="loop" muted="muted" width="60%"></video>
+    <video src="../residencia/assetsLomaSerena/OpenCall2027_A.mp4" id="video1" preload="auto" autoplay="true" loop="loop" muted="muted" width="60%"></video>
     
 </div>
 
   <div class="video2">
     
-    <video src="../residencia/assetsLomaSerena/LomaSserena2026.mp4" id="video2" preload="auto" autoplay="true" loop="loop" muted="muted" width="60%"></video>
+    <video src="../residencia/assetsLomaSerena/OpenCall2027_B.mp4" id="video2" preload="auto" autoplay="true" loop="loop" muted="muted" width="60%"></video>
     
 </div>
 
 
 <script>
 // Get the video
-var video = document.getElementById("../residencia/assetsLomaSerena/LomaSerena2026.mp4");
+var video = document.getElementById("../residencia/assetsLomaSerena/OpenCall2027_A.mp4");
 </script>
 
 

@@ -1,0 +1,22 @@
+# robots.txt de virreina.space
+
+User-agent: *
+Allow: /
+Disallow: /assets/webfontkit/
+
+# Buscadores y asistentes de IA que consultan el sitio para responder preguntas
+# (ChatGPT, Perplexity, Claude). Permitidos de forma explícita.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /assets/webfontkit/
+
+# Bots de entrenamiento de modelos (GPTBot, ClaudeBot, Google-Extended, CCBot):
+# hoy NO están bloqueados. Si Virreina decide impedir que las obras de Parcela se usen
+# para entrenar IA, se agrega un bloque "User-agent: <bot>" con "Disallow: /" para cada uno.
+
+Sitemap: https://virreina.space/sitemap.xml
