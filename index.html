@@ -1,23 +1,26 @@
 
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virreina | Residencias artísticas en Colombia</title>
-<meta name="description" content="Espacio de arte contemporáneo en Colombia: residencias artísticas en Boyacá y Bogotá, exposiciones y proyectos web de artistas.">
+<title>Virreina | Contemporary Art Residency in Colombia</title>
+<meta name="description" content="Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.">
 <link rel="canonical" href="https://virreina.space/">
+<link rel="alternate" hreflang="en" href="https://virreina.space/">
+<link rel="alternate" hreflang="x-default" href="https://virreina.space/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Virreina">
-<meta property="og:locale" content="es_CO">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_CO">
 <meta property="og:url" content="https://virreina.space/">
-<meta property="og:title" content="Virreina | Residencias artísticas en Colombia">
-<meta property="og:description" content="Espacio de arte contemporáneo en Colombia: residencias artísticas en Boyacá y Bogotá, exposiciones y proyectos web de artistas.">
+<meta property="og:title" content="Virreina | Contemporary Art Residency in Colombia">
+<meta property="og:description" content="Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.">
 <meta property="og:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
-<meta property="og:image:alt" content="Logo de Virreina">
+<meta property="og:image:alt" content="Virreina logo">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Virreina | Residencias artísticas en Colombia">
-<meta name="twitter:description" content="Espacio de arte contemporáneo en Colombia: residencias artísticas en Boyacá y Bogotá, exposiciones y proyectos web de artistas.">
+<meta name="twitter:title" content="Virreina | Contemporary Art Residency in Colombia">
+<meta name="twitter:description" content="Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.">
 <meta name="twitter:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
 <script type="application/ld+json">
 {
@@ -39,7 +42,7 @@
         "height": 2084
       },
       "image": "https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png",
-      "description": "Espacio de arte contemporáneo en Colombia: residencias artísticas en Boyacá y Bogotá, exposiciones y proyectos web de artistas.",
+      "description": "Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.",
       "email": "virreina.space@gmail.com",
       "sameAs": [
         "https://www.instagram.com/virrreina/"
@@ -49,11 +52,16 @@
         "addressCountry": "CO"
       },
       "knowsAbout": [
-        "Residencias artísticas",
-        "Arte contemporáneo",
-        "Exposiciones",
-        "Screenings"
-      ]
+        "Art residency in Colombia",
+        "Contemporary art residency",
+        "International art residency",
+        "Art residency in Bogotá",
+        "Art residency in Boyacá",
+        "Art residency in Latin America",
+        "Residencia artística en Colombia",
+        "Residencia de arte contemporáneo"
+      ],
+      "areaServed": ["Bogotá", "Boyacá", "Colombia", "Latin America"]
     },
     {
       "@type": "WebSite",
@@ -62,8 +70,8 @@
       "name": "Virreina",
       "alternateName": "Virreina Space",
       "inLanguage": [
-        "es",
-        "en"
+        "en",
+        "es"
       ],
       "publisher": {
         "@id": "https://virreina.space/#organization"
@@ -78,15 +86,26 @@
 <link rel="stylesheet" type="text/css" href="style.css">
 <style>
 /* Texto de apoyo (SEO/IA) + experiencia de escritorio en movil. The CreActives */
-#intro-virreina{position:absolute;top:120px;left:28px;max-width:360px;z-index:50;pointer-events:none;
+#intro-virreina{position:absolute;top:120px;left:28px;max-width:380px;z-index:50;pointer-events:none;
  font-family:'Dia',helvetica,arial,sans-serif;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.85);
- font-size:13px;line-height:1.5;letter-spacing:.2px}
+ font-size:12.5px;line-height:1.5;letter-spacing:.2px}
 #intro-virreina p{margin:0 0 6px}
 #intro-virreina a{color:#fff;pointer-events:auto;text-decoration:underline}
 #intro-virreina .en{opacity:.8;font-style:italic}
-#hm-logo2,#hm-notice{display:none}
+#hm-logo2,#hm-notice,#hm-scroll{display:none}
+/* Moneda OPEN CALL de dos caras (sin titileo): caballo / texto. The CreActives */
+.APPLY{animation:none !important;transform:none !important;left:calc(50% - 80px) !important;top:35% !important;width:160px;height:160px}
+.APPLY a{display:block;width:160px;height:160px;-webkit-perspective:900px;perspective:900px}
+.coin3d{display:block;position:relative;width:160px;height:160px;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;animation:coinFlip 6s ease-in-out infinite}
+.coin-face{position:absolute;top:0;left:0;width:100%;height:100%;background-size:contain;background-repeat:no-repeat;background-position:center;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.coin-front{background-image:url("./residencia/assetsLomaSerena/coin1.png")}
+.coin-back{background-image:url("./residencia/assetsLomaSerena/coin2.png");-webkit-transform:rotateY(180deg);transform:rotateY(180deg)}
+@keyframes coinFlip{0%,35%{transform:rotateY(0deg)}50%,85%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+@media (prefers-reduced-motion:reduce){.coin3d{animation:none}}
+#intro-virreina .es{opacity:.85}
 .sr-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px}
-@keyframes spinCoinMovil{from{transform:perspective(700px) rotateY(0deg)}to{transform:perspective(700px) rotateY(360deg)}}
+@keyframes hmBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@media screen and (max-width:380px){.button__wrapper button, body .button__wrapper button{font-size:10.5px !important;padding:8px 12px !important;letter-spacing:.12em !important}}
 @media screen and (max-width:600px){
   html,body{overflow-x:hidden !important}
   /* Mostrar la experiencia de escritorio en movil */
@@ -97,18 +116,18 @@
   #APPLY{visibility:visible !important;display:block !important}
   /* Ocultar el formulario embebido */
   .fullscreen2{display:none !important;visibility:hidden !important}
-  /* Moneda roja animada: centrada + giro 3D mas suave (mejora) */
-  .APPLY{left:50% !important;top:39% !important;margin-left:-80px !important;margin-top:-80px !important;
-    animation:spinCoinMovil 6s linear infinite !important}
+  /* Moneda: centrada (dos caras, sin titileo) */
+  .APPLY{left:calc(50% - 80px) !important;top:calc(39% - 80px) !important;margin:0 !important}
   .estrellita{display:none !important}
   /* Logo encima de la moneda */
   #hm-logo2{display:block;position:absolute;top:13%;left:50%;transform:translateX(-50%);width:82px;height:auto;z-index:60;filter:drop-shadow(0 1px 5px rgba(0,0,0,.6))}
-  /* Notice bar: barra negra, texto blanco e icono, estilo footer de escritorio */
-  #hm-notice{display:flex;position:absolute;top:63%;left:0;right:0;justify-content:center;align-items:center;
-    flex-wrap:wrap;gap:0;z-index:60;background:#000;padding:11px 6px}
-  #hm-notice a{color:#fff !important;text-decoration:none;font-family:'Dia',helvetica,arial,sans-serif;
-    font-size:13px;letter-spacing:.3px;padding:4px 10px;white-space:nowrap}
-  #hm-notice a::before{content:"\1F784  ";color:#fff;font-size:10px;vertical-align:middle}
+  /* Notice bar: negro, texto blanco en MAYUSCULAS y subrayado, sin icono */
+  #hm-notice{display:flex;position:absolute;top:66%;left:0;right:0;justify-content:center;align-items:center;
+    flex-wrap:wrap;gap:6px 0;z-index:60;background:#000;padding:12px 4px}
+  #hm-notice a{color:#fff !important;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;
+    font-family:'Dia',helvetica,arial,sans-serif;font-size:11px;letter-spacing:.5px;text-transform:uppercase;padding:2px 6px;white-space:nowrap}
+  #hm-scroll{display:block;position:absolute;top:calc(100% - 44px);left:0;right:0;text-align:center;color:#fff;font-size:22px;z-index:60;
+    text-shadow:0 1px 4px rgba(0,0,0,.8);animation:hmBounce 1.8s ease-in-out infinite;pointer-events:none}
   /* Boton de cabecera: pill centrado, texto centrado, estrella dentro del marco */
   .button__wrapper{display:block !important;text-align:center !important;width:100% !important;max-width:none !important;margin:12px 0 0 !important;left:0 !important;right:0 !important}
   .button__wrapper button, body .button__wrapper button{display:inline-flex !important;align-items:center;justify-content:center;
@@ -116,8 +135,13 @@
   .button__wrapper button a{display:inline-flex;align-items:center}
   .button__wrapper button a::before{content:"\2726";color:#fff;font-size:11px;margin-right:7px}
   .button__wrapper marquee{display:none !important}
-  /* Texto de apoyo abajo, centrado y legible sobre el video */
-  #intro-virreina{display:block;top:auto;bottom:16px;left:14px;right:14px;max-width:none;text-align:center}
+  /* Texto de apoyo: justo debajo del primer pantallazo (se lee haciendo scroll) */
+  html,body{height:auto !important;overflow-y:auto !important}
+  .fullscreen{position:fixed !important;top:0;left:0;width:100%;height:100%;overflow:hidden}
+  .fullscreen video{position:absolute !important;top:0 !important;left:0 !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;object-fit:cover;transform:none !important}
+  #intro-virreina{display:block;position:absolute;top:100vh;bottom:auto;left:0;right:0;max-width:none;text-align:left;
+    background:rgba(0,0,0,.72);padding:28px 22px 40px;font-size:15px;line-height:1.6;pointer-events:auto}
+  #intro-virreina p{margin:0 0 18px}
 }
 </style>
 </head>
@@ -135,19 +159,21 @@
 
 
 <body>
-<h1 class="sr-h1">Virreina — espacio de arte contemporáneo en Colombia: residencias en Boyacá y Bogotá</h1>
-<section id="intro-virreina" aria-label="Sobre Virreina">
-<p><strong>Virreina es un espacio de arte contemporáneo en Colombia.</strong> Hacemos residencias artísticas en Oicatá (Boyacá) y Bogotá, exposiciones y proyectos web de artistas. <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="_blank" rel="noopener">Open Call 2027 abierta → Aplicar</a></p>
-<p class="en">Virreina is a contemporary art space in Colombia: artist residencies in Boyacá and Bogotá, exhibitions and artist web projects.</p>
+<h1 class="sr-h1">Virreina — Contemporary Art Residency in Colombia: artist residencies in Bogotá and Boyacá</h1>
+<section id="intro-virreina" aria-label="About Virreina">
+<p lang="en"><strong>VIRREINA is an independent contemporary art platform in Colombia</strong> that operates between the city and the countryside, the physical and the virtual. We run artist residencies in Bogotá (urban context) and Boyacá (rural context), exhibitions and web projects that explore the relationships between the rural and the digital in contemporary art practices. <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="_blank" rel="noopener">Open Call 2027 → Apply</a></p>
+<p lang="es" class="es"><strong>VIRREINA es una plataforma independiente de arte contemporáneo en Colombia</strong> que opera entre la ciudad y el campo, lo físico y lo virtual. Desarrollamos residencias artísticas en Bogotá (contexto urbano) y Boyacá (contexto rural), exposiciones y proyectos web que exploran las relaciones entre lo rural y lo digital en las prácticas artísticas contemporáneas.</p>
 </section>
 <!-- Movil: logo + notice bar (solo <=600px). The CreActives -->
 <img id="hm-logo2" src="./assets/[VRN]Logo/[VRN]Logos-18.svg" alt="Virreina">
-<nav id="hm-notice" aria-label="Secciones de Virreina">
-  <a href="./residencia/index.html">Residencias</a>
-  <a href="./parcela/index.html">Parcela</a>
-  <a href="./soloshow/index.html">SoloShow</a>
-  <a href="./about/index.html">About</a>
+<nav id="hm-notice" aria-label="Virreina sections">
+  <a href="./residencia/index.html">RESIDENCIES</a>
+  <a href="./parcela/index.html">PARCELA</a>
+  <a href="./soloshow/index.html">SOLO SHOW</a>
+  <a href="./about/index.html">ABOUT</a>
+  <a href="./residencia/FAQ.html">FAQS</a>
 </nav>
+<div id="hm-scroll" aria-hidden="true">&#8595;</div>
 
 
     <div id="container">
@@ -171,7 +197,11 @@
 
         
   <div class="fullscreen">
-          <video src="./assets/FlowScape 2024-01-14 15-54-26.mp4" id="video" preload="auto" autoplay="true" loop="loop" muted="muted"></video>
+          <video id="video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="./assets/video/virreina-bg-poster.jpg">
+            <source src="./assets/video/virreina-bg-720.mp4" type="video/mp4" media="(max-width: 600px)">
+            <source src="./assets/video/virreina-bg-1080.mp4" type="video/mp4">
+          </video>
+          <script>(function(){var v=document.getElementById('video');if(!v)return;v.muted=true;var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
   </div>
   
   <script>
@@ -220,11 +250,9 @@ https://forms.gle/uu4bxmi9xHsyZisZ7
 
 
 <div class="APPLY">
-  <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="">
-    <img src="./assets/BTN_OpenCall2025.gif"
-    alt="OPENCALL2027" height="160px" width="" ;="" >
+  <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="_blank" rel="noopener" aria-label="Open Call 2027: apply to the residency">
+    <span class="coin3d"><span class="coin-face coin-front"></span><span class="coin-face coin-back"></span></span>
   </a>
-  
 </div>
 
 
@@ -257,7 +285,7 @@ alt="VRN" height="40px" width="" ;="" >
 
 <!--Open Call Red Coin-->
 <div id="APPLY" class="flipX"> 
-  <a href="./residencia/apply.html" target="_blank">
+  <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="_blank" rel="noopener">
     <div id="euro">
       <article class="back"></article>
         <article class="middle"></article>
@@ -288,45 +316,36 @@ alt="VRN" height="40px" width="" ;="" >
 
       <ul class="list-inline">
         <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencias</li>
+        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
         <!--
           <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
         -->
         <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
           <!--
         <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
         -->
       </ul>
       <ul class="list-inline">
         <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencias</li>
+        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
         <!--
           <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
         -->
         <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
           <!--
         <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
         -->
       </ul>
       <ul class="list-inline">
         <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencias</li>
+        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
         <!--
           <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
         -->
         <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
-          <!--
-        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
-        -->
-      </ul>
-      <ul class="list-inline">
-        <li><a href="./about/index.html" target="">🟄 About</li>
-        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencias</li>
-        <!--
-          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
-        -->
-        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
           <!--
         <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
         -->
@@ -334,11 +353,25 @@ alt="VRN" height="40px" width="" ;="" >
       <ul class="list-inline">
         <li><a href="./about/index.html" target="">🟄 About</li>
         <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencias</li>
+        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
         <!--
           <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
         -->
         <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
+          <!--
+        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
+        -->
+      </ul>
+      <ul class="list-inline">
+        <li><a href="./about/index.html" target="">🟄 About</li>
+        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
+        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
+        <!--
+          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
+        -->
+        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
           <!--
         <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
         -->

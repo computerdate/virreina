@@ -1,25 +1,27 @@
 
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Residencias artísticas: Piso Térmico y Loma Serena | Virreina</title>
-<meta name="description" content="Dos residencias artísticas en Colombia: Piso Térmico (Bogotá) y Loma Serena (Boyacá). De 4 a 6 semanas para artistas, escritores, curadores y diseñadores.">
+<title>Art Residency in Colombia: Bogotá &amp; Boyacá | Virreina</title>
+<meta name="description" content="International contemporary art residencies in Colombia: Piso Térmico in Bogotá (urban) and Loma Serena in rural Boyacá. 4–6 weeks for artists worldwide.">
 <link rel="canonical" href="https://virreina.space/residencia/">
-<link rel="alternate" hreflang="es" href="https://virreina.space/residencia/">
-<link rel="alternate" hreflang="en" href="https://virreina.space/residencia/eng.html">
+<link rel="alternate" hreflang="es" href="https://virreina.space/residencia/esp.html">
+<link rel="alternate" hreflang="en" href="https://virreina.space/residencia/">
+<link rel="alternate" hreflang="x-default" href="https://virreina.space/residencia/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Virreina">
-<meta property="og:locale" content="es_CO">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_CO">
 <meta property="og:url" content="https://virreina.space/residencia/">
-<meta property="og:title" content="Residencias artísticas: Piso Térmico y Loma Serena | Virreina">
-<meta property="og:description" content="Dos residencias artísticas en Colombia: Piso Térmico (Bogotá) y Loma Serena (Boyacá). De 4 a 6 semanas para artistas, escritores, curadores y diseñadores.">
+<meta property="og:title" content="Art Residency in Colombia: Bogotá &amp; Boyacá | Virreina">
+<meta property="og:description" content="International contemporary art residencies in Colombia: Piso Térmico in Bogotá (urban) and Loma Serena in rural Boyacá. 4–6 weeks for artists worldwide.">
 <meta property="og:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
-<meta property="og:image:alt" content="Logo de Virreina">
+<meta property="og:image:alt" content="Virreina logo">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Residencias artísticas: Piso Térmico y Loma Serena | Virreina">
-<meta name="twitter:description" content="Dos residencias artísticas en Colombia: Piso Térmico (Bogotá) y Loma Serena (Boyacá). De 4 a 6 semanas para artistas, escritores, curadores y diseñadores.">
+<meta name="twitter:title" content="Art Residency in Colombia: Bogotá &amp; Boyacá | Virreina">
+<meta name="twitter:description" content="International contemporary art residencies in Colombia: Piso Térmico in Bogotá (urban) and Loma Serena in rural Boyacá. 4–6 weeks for artists worldwide.">
 <meta name="twitter:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
 <link rel="shortcut icon" href="https://d2w9rnfcy7mm78.cloudfront.net/20258157/original_cb2d2cb2a0fa98eeceb439265532836d.png?1675757381?bc=0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,15 +32,34 @@
   <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
   </script>
 <style>
-/* Responsive movil residencia - The CreActives (bloque propio, gana por orden) */
+/* ===== Responsive movil real - Residencias (The CreActives) ===== */
 @media screen and (max-width:600px){
-  html, body{ overflow-x:hidden !important; max-width:100% !important; }
-  .video1, .video2{ width:100vw !important; left:50% !important; }
-  .clock{ max-width:42% !important; left:auto !important; right:2% !important; width:auto !important; overflow:hidden; }
-  .seccion{ max-width:46% !important; left:auto !important; right:2% !important; width:auto !important; }
-  .container{ position:relative !important; z-index:5; width:88% !important; margin:3vh auto 6vh !important;
-    font-size:14px !important; line-height:1.5 !important; text-align:left; color:#111; }
-  .container *{ font-size:14px !important; line-height:1.5 !important; }
+  html{overflow:visible !important;overflow-x:hidden !important;height:auto !important}
+  body{height:auto !important;min-height:100vh;margin:0 !important;padding:58px 0 150px !important;box-sizing:border-box;
+    display:flex !important;flex-wrap:wrap;justify-content:center;align-content:flex-start;overflow-x:hidden !important}
+  .seccion{position:static !important;flex:0 0 100%;width:auto !important;height:auto !important;left:auto !important;top:auto !important;
+    padding:0 20px 14px !important;box-sizing:border-box;font-size:13px !important;letter-spacing:.12em;overflow:visible !important}
+  .seccion p{margin:0;font-size:13px !important}
+  .video1,.video2{position:relative !important;top:auto !important;left:auto !important;transform:none !important;
+    flex:0 0 44vw;width:44vw !important;height:auto !important;min-width:0 !important;min-height:0 !important;
+    margin:0 1.5vw 18px !important;z-index:1 !important;overflow:hidden;border-radius:6px}
+  #video1,#video2{display:block;width:100% !important;height:auto !important;position:static !important}
+  .container{display:none !important}
+  #info{position:static !important;flex:0 0 100%;max-width:none !important;box-sizing:border-box;left:auto !important;top:auto !important;
+    padding:4px 22px 8px !important;font-size:16px !important;line-height:1.6 !important;color:#111}
+  #info p,#info a{font-size:16px !important;line-height:1.6 !important}
+  #info a{text-decoration:underline;text-underline-offset:3px}
+  #editions{position:static !important;flex:0 0 100%;max-width:none !important;box-sizing:border-box;left:auto !important;bottom:auto !important;
+    padding:14px 22px 10px !important}
+  #editions h3{font-size:14px !important;line-height:2 !important;font-weight:600;margin:0}
+  .idioma{position:fixed !important;top:10px !important;right:10px !important;left:auto !important;bottom:auto !important;
+    width:auto !important;height:auto !important;padding:7px 12px !important;background:rgba(255,255,255,.94);border-radius:18px;
+    box-shadow:0 1px 6px rgba(0,0,0,.15);z-index:3000 !important}
+  .idioma a{text-decoration:none;color:#000}
+  .idioma p{margin:0 !important;font-size:12px !important;white-space:nowrap}
+  #APPLY{position:relative !important;flex:0 0 100%;height:150px;right:auto !important;bottom:auto !important;padding:0 !important;max-width:none !important;margin:18px 0 4px}
+  #euro{left:50% !important;top:50% !important;right:auto !important;bottom:auto !important;margin:-75px 0 0 -75px !important}
+  .clock{display:none !important}
 }
 </style>
 </head>
@@ -96,7 +117,7 @@
 
 
   <body>
-<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px">Residencias artísticas de Virreina en Colombia: Loma Serena (Boyacá) y Piso Térmico (Bogotá)</h1>
+<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px">Art Residency in Colombia: Piso Térmico (Bogotá) and Loma Serena (Boyacá) — international contemporary art residency in Latin America</h1>
 
 
 <!--  seccion  -->
@@ -106,7 +127,7 @@
     <img src="../../assets/[VRN]Logo/[VRN]Logos-06.svg"
     alt="VRN" height="60px" width="" ;="">
     -->
-    <p>RESIDENCIAS</p>
+    <p>RESIDENCIES</p>
   </a>
 </div>
 
@@ -134,13 +155,13 @@
   
   <div class="video1">
     
-    <video src="../residencia/assetsLomaSerena/OpenCall2027_A.mp4" id="video1" preload="auto" autoplay="true" loop="loop" muted="muted" width="60%"></video>
+    <video src="../residencia/assetsLomaSerena/OpenCall2027_A_web.mp4" id="video1" preload="auto" autoplay muted loop playsinline webkit-playsinline width="60%"></video>
     
 </div>
 
   <div class="video2">
     
-    <video src="../residencia/assetsLomaSerena/OpenCall2027_B.mp4" id="video2" preload="auto" autoplay="true" loop="loop" muted="muted" width="60%"></video>
+    <video src="../residencia/assetsLomaSerena/OpenCall2027_B_web.mp4" id="video2" preload="auto" autoplay muted loop playsinline webkit-playsinline width="60%"></video>
     
 </div>
 
@@ -160,19 +181,19 @@ var video = document.getElementById("../residencia/assetsLomaSerena/OpenCall2027
  </div>
 <div id="info" class="ui-widget-content"> 
    <p>
-    Contamos con (2) dos programas de residencias:
+    VIRREINA runs two international contemporary art residency programs in Colombia:
     <br><br>
-    <a href="LomaSerena_OpenCall.html" target="_blank">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeRJ0qSVRjmq88fi5d2jragx2IVrllO6gNMfGW91H6NSCBUzQ/viewform" target="_blank" rel="noopener" aria-label="Apply to Piso Térmico, art residency in Bogotá">
     🏢   𝓟𝓘𝓢𝓞   𝓣𝓔𝓡𝓜𝓘𝓒𝓞   🏢  | 📍  BOGOTÁ  
     </a>
     <br>
-    <a href="LomaSerena_OpenCall.html" target="_blank">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeRJ0qSVRjmq88fi5d2jragx2IVrllO6gNMfGW91H6NSCBUzQ/viewform" target="_blank" rel="noopener" aria-label="Apply to Loma Serena, rural art residency in Boyacá">
     ⛰️   𝓛𝓞𝓜𝓐  𝓢𝓔𝓡𝓔𝓝𝓐  ⛰️ | 📍 BOYACÁ  
     </a>
     </p>
     <br><br>
 
-    Ambas residencias están dirigidas a artistas, escritores, comisarios, gestores culturales, cineastas, arquitectos y/o diseñadores cuya práctica cuenta con un compromiso crítico con y hacia el sector cultural en el que se desarrolla. Las dos tienen como fin propiciar la exploración y la duda colectiva, ofreciendo durante (4-6) cuatro a seis semanas un momento y espacio para repensarse las posibilidades de exhibición, circulación, producción y desarrollo de proyectos materiales y teóricos mientras se sumergen en una experiencia hecha a la medida del ecosistema cultural local. 
+    Both residencies are aimed at artists, writers, curators, cultural managers, filmmakers, architects, and/or designers whose practice has a critical commitment to and towards the cultural sector in which it is developed. The purpose of both residencies is to encourage exploration and collective doubt, offering for four to six (4-6) weeks a moment and space to rethink the possibilities of exhibition, circulation, production, and development of material and theoretical projects while immersed in an experience tailored to the local cultural ecosystem.
   </p>
   </div>
 
@@ -227,12 +248,8 @@ var video = document.getElementById("../residencia/assetsLomaSerena/OpenCall2027
 
 
   <div class="idioma">
-    <a href="./eng.html" target="_self">
-        <!--
-      <img src="../../assets/[VRN]Logo/[VRN]Logos-06.svg"
-      alt="VRN" height="60px" width="" ;="">
-      -->
-      <p>in inglish, prity plis 🤞</p>
+    <a href="./esp.html" target="_self" hreflang="es">
+      <p>en español, porfavor y gracias 💋</p>
     </a>
   </div>
 
