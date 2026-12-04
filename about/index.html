@@ -54,18 +54,24 @@
 @media (hover:none), (max-width:600px){.dropdown-content{display:none !important}}
 </style>
 <script id="about-fit">
-/* About en movil: el texto se ajusta al alto de la pantalla, sin scroll (The CreActives) */
-(function(){
-  function fit(){
+/* About en movil: el texto se ajusta al alto de la pantalla, sin scroll.
+   Se mide apenas aparece el texto (sin esperar imagenes) y usando el alto estable de la pantalla,
+   para que no salte al cargar ni cuando Safari muestra/oculta su barra. (The CreActives) */
+window.vrnFit=(function(){
+  var lastW=0;
+  function fit(force){
     var box=document.getElementById('T0'); if(!box) return; var h=box.querySelector('h1'); if(!h) return;
-    if(window.innerWidth>600){h.style.fontSize='';return;}
-    var lo=11,hi=30;
+    var w=document.documentElement.clientWidth;
+    if(!force && w===lastW) return; lastW=w;
+    if(w>600){h.style.fontSize='';return;}
+    var H=document.documentElement.clientHeight, lo=11, hi=30;
     for(var i=0;i<14;i++){var mid=(lo+hi)/2;h.style.fontSize=mid+'px';
-      if(h.getBoundingClientRect().bottom<=window.innerHeight-12) lo=mid; else hi=mid;}
+      if(h.getBoundingClientRect().bottom<=H-12) lo=mid; else hi=mid;}
     h.style.fontSize=lo+'px';
   }
-  window.addEventListener('load',fit);window.addEventListener('resize',fit);window.addEventListener('orientationchange',function(){setTimeout(fit,250);});
-  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+  window.addEventListener('resize',function(){fit(false);});
+  window.addEventListener('orientationchange',function(){setTimeout(function(){fit(true);},300);});
+  return fit;
 })();
 </script>
 </head>
@@ -81,13 +87,13 @@
         </a>
     </button>
     <div class="dropdown-content">
-      <a href="../residencia/index.html">RESIDENCIES</a>
-      <a href="../parcela/index.html">PARCELA</a>
+      <a href="../residencia/">RESIDENCIES</a>
+      <a href="../parcela/">PARCELA</a>
       <!--
-      <a href="../soloshow/index.html">SoloShow</a>
-      <a href="../screenings/index.html">Screenings</a>
+      <a href="../soloshow/">SoloShow</a>
+      <a href="../screenings/">Screenings</a>
       -->
-      <a href="../about/index.html">ABOUT</a>
+      <a href="../about/">ABOUT</a>
     </div>
   </div>       
 
@@ -124,7 +130,7 @@
 
 <!--  burrito  -->
 <div class="lol">
-  <a href="../chill_area/index.html" target="_parent">
+  <a href="../chill_area/" target="_parent">
     <img src="../assets/[VRN]Logo/[VRN]Logos-10.svg"
     alt="VRN" height="60px" width="" ;="">
   </a>
@@ -149,7 +155,7 @@
 <!--  OpenCall  -->
 <!--
 <div class="OpenCall">
-  <a href="../residencia/index.html" target="_blank">
+  <a href="../residencia/" target="_blank">
     <h2>📌OpenCall</h2>
   </a>
 </div>
@@ -158,8 +164,8 @@
 <div id="T0" class="ui-widget-content"> 
    <p>
     <h1>
-      <a class="readinglink">GREETINGS!,</a><img class="readingimg hover" src="./assets/hello.png"> WE ARE VIRREINA, <a class="readinglink">A DUAL SPACE</a><img class="readingimg hover" src="./assets/gemelis.webp"> FOR ARTISTIC EXPLORATION AND EXHIBITION THAT OPERATES SIMULTANEOUSLY BOTH ON <a class="readinglink">THE COMPUTER AND THE COUNTRYSIDE,</a><img class="readingimg hover" src="./assets/Spirit_y_Ferdinand.webp"> ADDRESSING THE RELATIONSHIP BETWEEN THE <a class="readinglink">RURAL</a><img class="readingimg hover" src="./assets/guaquero.jpg"> AND THE <a class="readinglink">VIRTUAL</a><img class="readingimg hover" src="./assets/9 dinamicas.png"> IN CONTEMPORARY ARTISTIC PRACTICES. WE DO RESIDENCIES, EXHIBITIONS, SCREENINGS, WALKS, AND PICNICS. IF YOU HAVE ANY DOUBTS ABOUT US, DON'T HESITATE TO <a class="readinglink" href="mailto:virreina.space@gmail.com" target="">CONTACT US,</a><img class="readingimg hover" src="./assets/cowmascotcomputer.jpg"> WE ARE JUST <a class="readinglink">YORELEJIJU</a><img class="readingimg hover" src="./assets/yorele.png"> AWAY. YOU CAN ALSO <a class="readinglink" href="https://www.instagram.com/virrreina/" target="_blank">GIVE US SOME LOVE</a><img class="readingimg hover" src="./assets/love.png"> BY PURCHASING <a class="readinglink" href="https://virreinaspace.mercadoshops.com.co/" target="_blank">OUR MERCH.</a><img class="readingimg hover" src="./assets/merch.png"> , <a class="readinglink" href="./partners.html" target="_blank">WORKING WITH US</a><img class="readingimg hover" src="./assets/colllab.jfif">, Y/O <a class="readinglink" href="./staff.html" target="_blank">SUPPORTING OUR STAFF</a><img class="readingimg hover" src="./assets/supportStaff1.jpg">.<!--O DONÁNDONOS AQUÍ.--> THANKS FOR STOPPING BY, WE HOPE YOU ENJOY YOUR STAY ON OUR <a class="readinglink">ONLINE PLOT</a><img class="readingimg hover" src="./assets/e-jardinero.jpg"> AND OUR <a class="readinglink">TROPICAL GARDEN.</a><img class="readingimg hover" src="./assets/jardinero.png"><br><br><a class="readinglink">XOXO.</a><img class="readingimg hover" src="./assets/becerrito.webp">
-    </h1>
+      <a class="readinglink">GREETINGS!,</a><img class="readingimg hover" src="./assets/hello.png"> WE ARE VIRREINA, <a class="readinglink">A DUAL SPACE</a><img class="readingimg hover" src="./assets/gemelis.webp"> FOR ARTISTIC EXPLORATION AND EXHIBITION THAT OPERATES SIMULTANEOUSLY BOTH ON <a class="readinglink">THE COMPUTER AND THE COUNTRYSIDE,</a><img class="readingimg hover" src="./assets/Spirit_y_Ferdinand.webp"> ADDRESSING THE RELATIONSHIP BETWEEN THE <a class="readinglink">RURAL</a><img class="readingimg hover" src="./assets/guaquero.jpg"> AND THE <a class="readinglink">VIRTUAL</a><img class="readingimg hover" src="./assets/9 dinamicas.png"> IN CONTEMPORARY ARTISTIC PRACTICES. WE DO RESIDENCIES, EXHIBITIONS, SCREENINGS, WALKS, AND PICNICS. IF YOU HAVE ANY DOUBTS ABOUT US, DON'T HESITATE TO <a class="readinglink" href="mailto:virreina.space@gmail.com" target="">CONTACT US,</a><img class="readingimg hover" src="./assets/cowmascotcomputer.jpg"> WE ARE JUST <a class="readinglink">YORELEJIJU</a><img class="readingimg hover" src="./assets/yorele.png"> AWAY. YOU CAN ALSO <a class="readinglink" href="https://www.instagram.com/virrreina/" target="_blank">GIVE US SOME LOVE</a><img class="readingimg hover" src="./assets/love.png"> BY PURCHASING <span class="merch-sin-enlace">OUR MERCH.</span><img class="readingimg hover" src="./assets/merch.png"> , <a class="readinglink" href="./partners.html" target="_blank">WORKING WITH US</a><img class="readingimg hover" src="./assets/colllab.jfif">, Y/O <a class="readinglink" href="./staff.html" target="_blank">SUPPORTING OUR STAFF</a><img class="readingimg hover" src="./assets/supportStaff1.jpg">.<!--O DONÁNDONOS AQUÍ.--> THANKS FOR STOPPING BY, WE HOPE YOU ENJOY YOUR STAY ON OUR <a class="readinglink">ONLINE PLOT</a><img class="readingimg hover" src="./assets/e-jardinero.jpg"> AND OUR <a class="readinglink">TROPICAL GARDEN.</a><img class="readingimg hover" src="./assets/jardinero.png"><br><br><a class="readinglink">XOXO.</a><img class="readingimg hover" src="./assets/becerrito.webp">
+    </h1><script>window.vrnFit&&window.vrnFit(true);</script>
   </p>
 <div>
 
@@ -179,25 +185,25 @@
   <div class="marquee">
     <div class="marquee__content">
       <ul class="list-inline">
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
       </ul>
       <ul class="list-inline">        
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
       </ul>
       <ul class="list-inline">        
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
-        <li><a href="../residencia/index.html" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
+        <li><a href="../residencia/" target="">OPEN CALL</li>
       </ul>
     </div>
   </div>
