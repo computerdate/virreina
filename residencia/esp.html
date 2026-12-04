@@ -3,6 +3,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Residencia artística en Colombia: Bogotá y Boyacá | Virreina</title>
 <meta name="description" content="Residencias artísticas internacionales de arte contemporáneo en Colombia: Piso Térmico en Bogotá y Loma Serena en Boyacá rural. De 4 a 6 semanas.">
@@ -17,13 +21,12 @@
 <meta property="og:url" content="https://virreina.space/residencia/esp.html">
 <meta property="og:title" content="Residencia artística en Colombia: Bogotá y Boyacá | Virreina">
 <meta property="og:description" content="Residencias artísticas internacionales de arte contemporáneo en Colombia: Piso Térmico en Bogotá y Loma Serena en Boyacá rural. De 4 a 6 semanas.">
-<meta property="og:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
+<meta property="og:image" content="https://virreina.space/assets/icons/og-virreina.jpg">
 <meta property="og:image:alt" content="Logo de Virreina">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Residencia artística en Colombia: Bogotá y Boyacá | Virreina">
 <meta name="twitter:description" content="Residencias artísticas internacionales de arte contemporáneo en Colombia: Piso Térmico en Bogotá y Loma Serena en Boyacá rural. De 4 a 6 semanas.">
-<meta name="twitter:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
-<link rel="shortcut icon" href="https://d2w9rnfcy7mm78.cloudfront.net/20258157/original_cb2d2cb2a0fa98eeceb439265532836d.png?1675757381?bc=0">
+<meta name="twitter:image" content="https://virreina.space/assets/icons/og-virreina.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Manrope:wght@500;600&family=Noto+Sans+Mono:wght@400;800&family=Playfair+Display:wght@500;900&display=swap" rel="stylesheet">
@@ -35,14 +38,14 @@
 /* ===== Responsive movil real - Residencias (The CreActives) ===== */
 @media screen and (max-width:600px){
   html{overflow:visible !important;overflow-x:hidden !important;height:auto !important}
-  body{height:auto !important;min-height:100vh;margin:0 !important;padding:58px 0 150px !important;box-sizing:border-box;
+  body{height:auto !important;min-height:100vh;margin:0 !important;padding:80px 0 60px !important;box-sizing:border-box;
     display:flex !important;flex-wrap:wrap;justify-content:center;align-content:flex-start;overflow-x:hidden !important}
   .seccion{position:static !important;flex:0 0 100%;width:auto !important;height:auto !important;left:auto !important;top:auto !important;
     padding:0 20px 14px !important;box-sizing:border-box;font-size:13px !important;letter-spacing:.12em;overflow:visible !important}
   .seccion p{margin:0;font-size:13px !important}
   .video1,.video2{position:relative !important;top:auto !important;left:auto !important;transform:none !important;
-    flex:0 0 44vw;width:44vw !important;height:auto !important;min-width:0 !important;min-height:0 !important;
-    margin:0 1.5vw 18px !important;z-index:1 !important;overflow:hidden;border-radius:6px}
+    flex:0 0 64vw;width:64vw !important;height:auto !important;min-width:0 !important;min-height:0 !important;
+    margin:0 0 18px !important;z-index:1 !important;overflow:hidden;border-radius:6px}
   #video1,#video2{display:block;width:100% !important;height:auto !important;position:static !important}
   .container{display:none !important}
   #info{position:static !important;flex:0 0 100%;max-width:none !important;box-sizing:border-box;left:auto !important;top:auto !important;
@@ -62,6 +65,25 @@
   .clock{display:none !important}
 }
 </style>
+<style id="vrn-logo">
+/* Logo VRN uniforme en todo el sitio (The CreActives) */
+.dropdown{position:absolute !important;top:10px !important;left:10px !important;right:auto !important;bottom:auto !important;margin:0 !important;z-index:5000 !important}
+.dropbtn{position:static !important;top:auto !important;left:auto !important;padding:0 !important;margin:0 !important;border:0 !important;background:transparent !important;line-height:0 !important;width:auto !important;height:auto !important}
+.dropbtn img{width:56px !important;height:auto !important;display:block !important}
+@media (hover:none), (max-width:600px){.dropdown-content{display:none !important}}
+</style>
+<style id="video-unico">
+@media (min-width:601px){.video1{left:42% !important}}
+video::-webkit-media-controls-start-playback-button{display:none !important;-webkit-appearance:none}
+video::-webkit-media-controls{display:none !important}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var vs=[].slice.call(document.querySelectorAll('video'));
+  function go(){vs.forEach(function(v){v.muted=true;var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});});}
+  go();['touchstart','click','scroll'].forEach(function(e){window.addEventListener(e,go,{once:true,passive:true});});
+});
+</script>
 </head>
 
 
@@ -155,15 +177,10 @@
   
   <div class="video1">
     
-    <video src="../residencia/assetsLomaSerena/OpenCall2027_A_web.mp4" id="video1" preload="auto" autoplay muted loop playsinline webkit-playsinline width="60%"></video>
+    <video src="../residencia/assetsLomaSerena/OpenCall2027_web.mp4" id="video1" preload="auto" autoplay muted loop playsinline webkit-playsinline poster="../residencia/assetsLomaSerena/OpenCall2027_poster.jpg" width="60%" aria-label="Virreina Open Call 2027"></video>
     
 </div>
 
-  <div class="video2">
-    
-    <video src="../residencia/assetsLomaSerena/OpenCall2027_B_web.mp4" id="video2" preload="auto" autoplay muted loop playsinline webkit-playsinline width="60%"></video>
-    
-</div>
 
 
 <script>
@@ -224,21 +241,21 @@ var video = document.getElementById("../residencia/assetsLomaSerena/OpenCall2027
 
   <div id="editions" class="ui-widget-content">     
   <h3>
-  🟄<a href="LomaSerena_09_2023.html" target="_self">09.2023</a>
+  ✦<a href="LomaSerena_09_2023.html" target="_self">09.2023</a>
   <br>
-  🟄<a href="LomaSerena_03_2024.html" target="_self">03.2024</a>
-  🟄<a href="LomaSerena_04_2024.html" target="_self">04.2024</a>
-  🟄<a href="LomaSerena_09_2024.html" target="_self">09.2024</a>
-  🟄<a href="" target="_self">10.2024</a>
+  ✦<a href="LomaSerena_03_2024.html" target="_self">03.2024</a>
+  ✦<a href="LomaSerena_04_2024.html" target="_self">04.2024</a>
+  ✦<a href="LomaSerena_09_2024.html" target="_self">09.2024</a>
+  ✦<a href="" target="_self">10.2024</a>
   <br>
-  🟄<a href="" target="_self">03.2025</a>
-  🟄<a href="" target="_self">04.2025</a>
-  🟄<a href="" target="_self">06.2025</a>
-  🟄<a href="" target="_self">07.2025</a>
+  ✦<a href="" target="_self">03.2025</a>
+  ✦<a href="" target="_self">04.2025</a>
+  ✦<a href="" target="_self">06.2025</a>
+  ✦<a href="" target="_self">07.2025</a>
   <!--
-  🟄<a href="" target="_self">08.2025</a>
-  🟄<a href="" target="_self">09.2025</a>
-  🟄<a href="" target="_self">10.2025</a>
+  ✦<a href="" target="_self">08.2025</a>
+  ✦<a href="" target="_self">09.2025</a>
+  ✦<a href="" target="_self">10.2025</a>
   -->
   </h3>
   </div>

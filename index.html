@@ -3,6 +3,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Virreina | Contemporary Art Residency in Colombia</title>
 <meta name="description" content="Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.">
@@ -16,12 +20,12 @@
 <meta property="og:url" content="https://virreina.space/">
 <meta property="og:title" content="Virreina | Contemporary Art Residency in Colombia">
 <meta property="og:description" content="Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.">
-<meta property="og:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
+<meta property="og:image" content="https://virreina.space/assets/icons/og-virreina.jpg">
 <meta property="og:image:alt" content="Virreina logo">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Virreina | Contemporary Art Residency in Colombia">
 <meta name="twitter:description" content="Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.">
-<meta name="twitter:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
+<meta name="twitter:image" content="https://virreina.space/assets/icons/og-virreina.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,11 +41,11 @@
       "url": "https://virreina.space/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png",
-        "width": 2084,
-        "height": 2084
+        "url": "https://virreina.space/assets/icons/favicon-512.png",
+        "width": 512,
+        "height": 512
       },
-      "image": "https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png",
+      "image": "https://virreina.space/assets/icons/og-virreina.jpg",
       "description": "Independent contemporary art platform in Colombia: international artist residencies in Bogotá (urban) and rural Boyacá, exhibitions and artist web projects.",
       "email": "virreina.space@gmail.com",
       "sameAs": [
@@ -80,7 +84,6 @@
   ]
 }
 </script>
-<link rel="shortcut icon" href="./assets/[VRN]Logo/[VRN]Logos-27.png">
 <link rel="preconnect" href="https://fonts.gstatic.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" type="text/css" href="style.css">
@@ -93,6 +96,7 @@
 #intro-virreina a{color:#fff;pointer-events:auto;text-decoration:underline}
 #intro-virreina .en{opacity:.8;font-style:italic}
 #hm-logo2,#hm-notice,#hm-scroll{display:none}
+video::-webkit-media-controls-start-playback-button{display:none !important;-webkit-appearance:none}
 /* Moneda OPEN CALL de dos caras (sin titileo): caballo / texto. The CreActives */
 .APPLY{animation:none !important;transform:none !important;left:calc(50% - 80px) !important;top:35% !important;width:160px;height:160px}
 .APPLY a{display:block;width:160px;height:160px;-webkit-perspective:900px;perspective:900px}
@@ -120,12 +124,16 @@
   .APPLY{left:calc(50% - 80px) !important;top:calc(39% - 80px) !important;margin:0 !important}
   .estrellita{display:none !important}
   /* Logo encima de la moneda */
-  #hm-logo2{display:block;position:absolute;top:13%;left:50%;transform:translateX(-50%);width:82px;height:auto;z-index:60;filter:drop-shadow(0 1px 5px rgba(0,0,0,.6))}
+  #hm-logo2{display:block;position:absolute;top:24%;left:50%;transform:translateX(-50%);width:82px;height:auto;z-index:60;filter:drop-shadow(0 1px 5px rgba(0,0,0,.6))}
   /* Notice bar: negro, texto blanco en MAYUSCULAS y subrayado, sin icono */
-  #hm-notice{display:flex;position:absolute;top:66%;left:0;right:0;justify-content:center;align-items:center;
-    flex-wrap:wrap;gap:6px 0;z-index:60;background:#000;padding:12px 4px}
-  #hm-notice a{color:#fff !important;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;
-    font-family:'Dia',helvetica,arial,sans-serif;font-size:11px;letter-spacing:.5px;text-transform:uppercase;padding:2px 6px;white-space:nowrap}
+  #hm-notice{display:flex;position:absolute;top:47%;left:14px;right:14px;justify-content:center;align-items:center;
+    flex-wrap:wrap;gap:10px;z-index:60;background:none;padding:0}
+  #hm-notice a{color:#fff !important;text-decoration:none;font-family:'Dia',helvetica,arial,sans-serif;font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;white-space:nowrap;padding:12px 17px;border-radius:999px;
+    background:rgba(18,18,18,.38);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+    border:1px solid rgba(255,255,255,.28);box-shadow:0 6px 20px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.2);
+    transition:transform .15s ease,background .15s ease}
+  #hm-notice a:active{transform:scale(.96);background:rgba(18,18,18,.6)}
   #hm-scroll{display:block;position:absolute;top:calc(100% - 44px);left:0;right:0;text-align:center;color:#fff;font-size:22px;z-index:60;
     text-shadow:0 1px 4px rgba(0,0,0,.8);animation:hmBounce 1.8s ease-in-out infinite;pointer-events:none}
   /* Boton de cabecera: pill centrado, texto centrado, estrella dentro del marco */
@@ -135,6 +143,8 @@
   .button__wrapper button a{display:inline-flex;align-items:center}
   .button__wrapper button a::before{content:"\2726";color:#fff;font-size:11px;margin-right:7px}
   .button__wrapper marquee{display:none !important}
+  .button__wrapper button, body .button__wrapper button{left:0 !important;right:0 !important;margin:0 auto !important;width:max-content !important;max-width:94vw !important;top:10px !important}
+  .button__wrapper button::before{position:absolute !important;left:0;right:0;top:-15px;pointer-events:none}
   /* Texto de apoyo: justo debajo del primer pantallazo (se lee haciendo scroll) */
   html,body{height:auto !important;overflow-y:auto !important}
   .fullscreen{position:fixed !important;top:0;left:0;width:100%;height:100%;overflow:hidden}
@@ -201,7 +211,7 @@
             <source src="./assets/video/virreina-bg-720.mp4" type="video/mp4" media="(max-width: 600px)">
             <source src="./assets/video/virreina-bg-1080.mp4" type="video/mp4">
           </video>
-          <script>(function(){var v=document.getElementById('video');if(!v)return;v.muted=true;var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});})();</script>
+          <script>(function(){var v=document.getElementById('video');if(!v)return;function go(){v.muted=true;var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){});}go();['touchstart','click','scroll'].forEach(function(e){window.addEventListener(e,go,{once:true,passive:true});});})();</script>
   </div>
   
   <script>
@@ -249,11 +259,13 @@ https://forms.gle/uu4bxmi9xHsyZisZ7
 
 
 
+<!-- MONEDA OPEN CALL desactivada a pedido del disenador. Para reactivarla, quitar este comentario.
 <div class="APPLY">
   <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="_blank" rel="noopener" aria-label="Open Call 2027: apply to the residency">
     <span class="coin3d"><span class="coin-face coin-front"></span><span class="coin-face coin-back"></span></span>
   </a>
 </div>
+-->
 
 
 
@@ -284,6 +296,7 @@ alt="VRN" height="40px" width="" ;="" >
 
 
 <!--Open Call Red Coin-->
+<!-- moneda flip antigua desactivada (invisible y con imagenes rotas)
 <div id="APPLY" class="flipX"> 
   <a href="https://forms.gle/XznvU4NL1nWGrPW2A" target="_blank" rel="noopener">
     <div id="euro">
@@ -301,6 +314,7 @@ alt="VRN" height="40px" width="" ;="" >
     </div>    
   </a>
 </div>
+-->
 
 </body>
 
@@ -315,65 +329,65 @@ alt="VRN" height="40px" width="" ;="" >
     <div class="marquee__content">
 
       <ul class="list-inline">
-        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
+        <li><a href="./parcela/index.html" target="">✦ Parcela</li>
+        <li><a href="./residencia/index.html" target="">✦ Residencies</li>
         <!--
-          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
+          <li><a href="./screenings/index.html" target="">✦ Screenings</li>
         -->
-        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
-        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
+        <li><a href="./soloshow/index.html" target="">✦ SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">✦ FAQs</li>
           <!--
-        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
+        <li><a href="./princesa/index.html" target="">✦ Princesa</li>
         -->
       </ul>
       <ul class="list-inline">
-        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
+        <li><a href="./parcela/index.html" target="">✦ Parcela</li>
+        <li><a href="./residencia/index.html" target="">✦ Residencies</li>
         <!--
-          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
+          <li><a href="./screenings/index.html" target="">✦ Screenings</li>
         -->
-        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
-        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
+        <li><a href="./soloshow/index.html" target="">✦ SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">✦ FAQs</li>
           <!--
-        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
+        <li><a href="./princesa/index.html" target="">✦ Princesa</li>
         -->
       </ul>
       <ul class="list-inline">
-        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
+        <li><a href="./parcela/index.html" target="">✦ Parcela</li>
+        <li><a href="./residencia/index.html" target="">✦ Residencies</li>
         <!--
-          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
+          <li><a href="./screenings/index.html" target="">✦ Screenings</li>
         -->
-        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
-        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
+        <li><a href="./soloshow/index.html" target="">✦ SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">✦ FAQs</li>
           <!--
-        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
+        <li><a href="./princesa/index.html" target="">✦ Princesa</li>
         -->
       </ul>
       <ul class="list-inline">
-        <li><a href="./about/index.html" target="">🟄 About</li>
-        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
+        <li><a href="./about/index.html" target="">✦ About</li>
+        <li><a href="./parcela/index.html" target="">✦ Parcela</li>
+        <li><a href="./residencia/index.html" target="">✦ Residencies</li>
         <!--
-          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
+          <li><a href="./screenings/index.html" target="">✦ Screenings</li>
         -->
-        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
-        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
+        <li><a href="./soloshow/index.html" target="">✦ SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">✦ FAQs</li>
           <!--
-        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
+        <li><a href="./princesa/index.html" target="">✦ Princesa</li>
         -->
       </ul>
       <ul class="list-inline">
-        <li><a href="./about/index.html" target="">🟄 About</li>
-        <li><a href="./parcela/index.html" target="">🟄 Parcela</li>
-        <li><a href="./residencia/index.html" target="">🟄 Residencies</li>
+        <li><a href="./about/index.html" target="">✦ About</li>
+        <li><a href="./parcela/index.html" target="">✦ Parcela</li>
+        <li><a href="./residencia/index.html" target="">✦ Residencies</li>
         <!--
-          <li><a href="./screenings/index.html" target="">🟄 Screenings</li>
+          <li><a href="./screenings/index.html" target="">✦ Screenings</li>
         -->
-        <li><a href="./soloshow/index.html" target="">🟄 SoloShow</li>
-        <li><a href="./residencia/FAQ.html" target="">🟄 FAQs</li>
+        <li><a href="./soloshow/index.html" target="">✦ SoloShow</li>
+        <li><a href="./residencia/FAQ.html" target="">✦ FAQs</li>
           <!--
-        <li><a href="./princesa/index.html" target="">🟄 Princesa</li>
+        <li><a href="./princesa/index.html" target="">✦ Princesa</li>
         -->
       </ul>
     </div>

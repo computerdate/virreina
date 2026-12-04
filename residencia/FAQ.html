@@ -3,6 +3,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Art Residency in Colombia: FAQ | Virreina</title>
 <meta name="description" content="Answers about our art residencies in Colombia (Bogotá and Boyacá): costs and grants, dates, what is included, language, travel and applying as a collective.">
@@ -17,13 +21,12 @@
 <meta property="og:url" content="https://virreina.space/residencia/FAQ.html">
 <meta property="og:title" content="Art Residency in Colombia: FAQ | Virreina">
 <meta property="og:description" content="Answers about our art residencies in Colombia (Bogotá and Boyacá): costs and grants, dates, what is included, language, travel and applying as a collective.">
-<meta property="og:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
+<meta property="og:image" content="https://virreina.space/assets/icons/og-virreina.jpg">
 <meta property="og:image:alt" content="Logo de Virreina">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Art Residency in Colombia: FAQ | Virreina">
 <meta name="twitter:description" content="Answers about our art residencies in Colombia (Bogotá and Boyacá): costs and grants, dates, what is included, language, travel and applying as a collective.">
-<meta name="twitter:image" content="https://virreina.space/assets/%5BVRN%5DLogo/%5BVRN%5DLogos-27.png">
-<link rel="shortcut icon" href="https://d2w9rnfcy7mm78.cloudfront.net/20258157/original_cb2d2cb2a0fa98eeceb439265532836d.png?1675757381?bc=0">
+<meta name="twitter:image" content="https://virreina.space/assets/icons/og-virreina.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Manrope:wght@500;600&family=Noto+Sans+Mono:wght@400;800&family=Playfair+Display:wght@500;900&display=swap" rel="stylesheet">
@@ -118,6 +121,37 @@ html{overflow-y:auto !important}
   font-family:'Dia',helvetica,arial,sans-serif;font-size:12px;padding:7px 12px;border-radius:18px;box-shadow:0 1px 6px rgba(0,0,0,.15);text-decoration:none;white-space:nowrap}
 @media screen and (max-width:600px){.lang-pill{right:10px;transform:none;top:10px}}
 </style>
+<style id="vrn-logo">
+/* Logo VRN uniforme en todo el sitio (The CreActives) */
+.dropdown{position:absolute !important;top:10px !important;left:10px !important;right:auto !important;bottom:auto !important;margin:0 !important;z-index:5000 !important}
+.dropbtn{position:static !important;top:auto !important;left:auto !important;padding:0 !important;margin:0 !important;border:0 !important;background:transparent !important;line-height:0 !important;width:auto !important;height:auto !important}
+.dropbtn img{width:56px !important;height:auto !important;display:block !important}
+@media (hover:none), (max-width:600px){.dropdown-content{display:none !important}}
+</style>
+<style id="faq-legible">
+/* Respuestas legibles (The CreActives) */
+.hovertext:before{text-align:justify !important;-webkit-hyphens:auto;hyphens:auto;width:max-content !important;max-width:min(440px,38vw) !important;
+  padding:12px 14px !important;line-height:1.5 !important;font-size:14px;background:#fff !important;color:#111 !important;
+  border-radius:8px;box-shadow:0 8px 28px rgba(0,0,0,.18);z-index:50 !important;text-decoration:none;font-weight:400;letter-spacing:0;text-transform:none}
+.hovertext{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hovertext.is-open:before{opacity:1 !important;visibility:visible !important}
+.hovertext:hover,.hovertext.is-open{z-index:4001 !important}
+.hovertext:before{transition:opacity .25s ease !important}
+@media screen and (max-width:600px){
+  .apply{display:none !important}
+  .hovertext:before{position:fixed !important;left:12px !important;right:12px !important;top:auto !important;bottom:12px !important;
+    width:auto !important;max-width:none !important;max-height:58vh;overflow:auto;text-align:left !important;font-size:14.5px !important;
+    padding:16px 18px !important;border:1px solid rgba(0,0,0,.08);z-index:4000 !important}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var qs=[].slice.call(document.querySelectorAll('.hovertext'));
+  qs.forEach(function(q){q.setAttribute('tabindex','0');q.setAttribute('role','button');
+    q.addEventListener('click',function(e){e.stopPropagation();var o=q.classList.contains('is-open');qs.forEach(function(x){x.classList.remove('is-open');});if(!o)q.classList.add('is-open');});});
+  document.addEventListener('click',function(){qs.forEach(function(x){x.classList.remove('is-open');});});
+});
+</script>
 </head>
 
 
